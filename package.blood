@@ -1,0 +1,6 @@
+Package {
+    name: "dotenv"
+    version: "0.1.0"
+    entry: "dotenv.main"
+    ffi: Ffi {}
+}
